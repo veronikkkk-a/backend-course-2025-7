@@ -1,0 +1,14 @@
+{
+  "name": "backend-course-2025-7",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+  "start": "node server.js",
+  "dev": "nodemon server.js -h 0.0.0.0 -p 3000 -c uploads",
+  "debug": "node --inspect=0.0.0.0:9229 server.js -h 0.0.0.0 -p 3000 -c uploads"
+}
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": ""
+}
